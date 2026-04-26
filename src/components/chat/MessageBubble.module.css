@@ -1,0 +1,165 @@
+.row {
+  display: flex;
+  gap: 12px;
+  padding: 14px 20px;
+  position: relative;
+  transition: background 0.1s;
+}
+
+.row:hover {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.row:hover .msgActions {
+  opacity: 1;
+}
+
+.userRow {
+  flex-direction: row;
+}
+
+.aiRow {
+  flex-direction: row;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.userAvatar {
+  background: #e5e7eb;
+  color: #6b7280;
+}
+
+.aiAvatar {
+  background: var(--primary);
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.sender {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.time {
+  font-size: 11.5px;
+  color: #9ca3af;
+}
+
+.text {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.65;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* Edit area */
+.editArea {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.editTextarea {
+  width: 100%;
+  font-family: inherit;
+  font-size: 14px;
+  color: #374151;
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+  padding: 10px 12px;
+  resize: vertical;
+  outline: none;
+  line-height: 1.65;
+  box-sizing: border-box;
+}
+
+.editActions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.cancelBtn,
+.saveBtn {
+  padding: 5px 14px;
+  border-radius: 6px;
+  border: none;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.15s;
+}
+
+.cancelBtn {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.cancelBtn:hover {
+  background: #e5e7eb;
+}
+
+.saveBtn {
+  background: var(--primary);
+  color: #fff;
+}
+
+.saveBtn:hover {
+  background: var(--primary-hover);
+}
+
+/* Message action buttons */
+.msgActions {
+  display: flex;
+  gap: 4px;
+  align-items: flex-start;
+  opacity: 0;
+  transition: opacity 0.15s;
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+.actionBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 6px;
+  color: #9ca3af;
+  display: flex;
+  align-items: center;
+  transition: background 0.12s, color 0.12s;
+}
+
+.actionBtn:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.deleteBtn:hover {
+  background: #fef2f2;
+  color: #ef4444;
+}
